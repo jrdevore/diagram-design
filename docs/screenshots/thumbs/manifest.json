@@ -151,6 +151,15 @@
       "thumb_sha256": "043988d1a26c19c2f78a07f91e60faeacc62daddbd34c0a78337005661444038"
     },
     {
+      "thumb": "git-graph.webp",
+      "source": "docs/screenshots/git-graph.png",
+      "source_sha256": "91a9d1a622c236e0940b572688db773d0eb0ee740740d533c4994346a0b6f157",
+      "width": 600,
+      "height": 338,
+      "quality": 82,
+      "thumb_sha256": "006560e3f0fbfb6cd3ffe7eeb4df082eb2b708ea7501916ede4aae0fd773d09e"
+    },
+    {
       "thumb": "heatmap.webp",
       "source": "docs/screenshots/heatmap.png",
       "source_sha256": "fcc5ac842da8d09b8b685aa52ba6d2032465a4029a73aa094554079e1ee6817e",
@@ -340,6 +349,15 @@
       "thumb_sha256": "34a4b52c7d20b747613a5e7cf0b2c5a2b2ade2a693321f511db00c3bff06e014"
     },
     {
+      "thumb": "schedule-network.webp",
+      "source": "docs/screenshots/schedule-network.png",
+      "source_sha256": "3cd3fbc30a9f742ae63be793ca6f175b99438da7a762555b428a35e620d79abe",
+      "width": 600,
+      "height": 360,
+      "quality": 82,
+      "thumb_sha256": "b5ee22cd3190c109293d487539f66385da83b95d5b4babb00833baa02195041c"
+    },
+    {
       "thumb": "sequence.webp",
       "source": "docs/screenshots/sequence.png",
       "source_sha256": "84abdd95b790fbef6139e9ccc4f75c954d7c83cb0881d14d9e2400ea2c1d14c9",
@@ -365,6 +383,15 @@
       "height": 276,
       "quality": 82,
       "thumb_sha256": "3e25f72671fcfcd1cb39374e77f0819f960011c12ed491881ebd6977b74d7477"
+    },
+    {
+      "thumb": "steps.webp",
+      "source": "docs/screenshots/steps.png",
+      "source_sha256": "e111727d6461fe95c56a5e0535b7179d94886ef2eb41fb0aac10c7765611902d",
+      "width": 600,
+      "height": 338,
+      "quality": 82,
+      "thumb_sha256": "96f1ca32ea44adb9954635a1bff5d1759a5ed59a7888725982f583a4fde41f53"
     },
     {
       "thumb": "story-map.webp",
@@ -419,6 +446,15 @@
       "height": 407,
       "quality": 82,
       "thumb_sha256": "0884f5b18001518e4b5aeda408eb011fc84bd45f859f54d735f559044fc0c3b5"
+    },
+    {
+      "thumb": "unit-grid.webp",
+      "source": "docs/screenshots/unit-grid.png",
+      "source_sha256": "0aa355eabdc6ccc6d33becb8b287a3c2245fc094353d6ae247e0d654398990fb",
+      "width": 600,
+      "height": 234,
+      "quality": 82,
+      "thumb_sha256": "cecf9266d5cb90d1d871647f52de914612c0558d92f45f21f0aa49a83457037b"
     },
     {
       "thumb": "venn.webp",

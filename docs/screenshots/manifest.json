@@ -75,6 +75,15 @@
       "height": 1154
     },
     {
+      "slug": "steps",
+      "source": "skills/diagram-design/assets/example-steps.html",
+      "screenshot": "docs/screenshots/steps.png",
+      "source_sha256": "86c1a6acba504c9d04237c5a66d94dce01ef64ec4f89edca16a5fa8a74f6f14d",
+      "screenshot_sha256": "e111727d6461fe95c56a5e0535b7179d94886ef2eb41fb0aac10c7765611902d",
+      "width": 2560,
+      "height": 1442
+    },
+    {
       "slug": "timeline",
       "source": "skills/diagram-design/assets/example-timeline.html",
       "screenshot": "docs/screenshots/timeline.png",
@@ -82,6 +91,15 @@
       "screenshot_sha256": "425b2eb748d973576b6911abb5a816b30f03f6c61dbfa0f24221dc8f0962d134",
       "width": 2400,
       "height": 1010
+    },
+    {
+      "slug": "git-graph",
+      "source": "skills/diagram-design/assets/example-git-graph.html",
+      "screenshot": "docs/screenshots/git-graph.png",
+      "source_sha256": "ea63cd687bd0cf1789e187469778f85ef06dbbb2daaa4c8f46849148933d8813",
+      "screenshot_sha256": "91a9d1a622c236e0940b572688db773d0eb0ee740740d533c4994346a0b6f157",
+      "width": 2560,
+      "height": 1442
     },
     {
       "slug": "swimlane",
@@ -440,6 +458,24 @@
       "screenshot": "docs/screenshots/event-modeling.png",
       "source_sha256": "142b4e758159448e05d31a3b3c55e0da12662920bd22bc9bd21c01cd85abeb74",
       "screenshot_sha256": "9b16f4b4e6683ecb553312b9935cad1fd70de0711165a231bab4e2002f7ed8dc",
+      "width": 2400,
+      "height": 1440
+    },
+    {
+      "slug": "unit-grid",
+      "source": "skills/diagram-design/assets/example-unit-grid.html",
+      "screenshot": "docs/screenshots/unit-grid.png",
+      "source_sha256": "a09af380f38271521a32d5f0959a440d736071d0a96ebf97586d19e2c96c83e0",
+      "screenshot_sha256": "0aa355eabdc6ccc6d33becb8b287a3c2245fc094353d6ae247e0d654398990fb",
+      "width": 2076,
+      "height": 810
+    },
+    {
+      "slug": "schedule-network",
+      "source": "skills/diagram-design/assets/example-schedule-network.html",
+      "screenshot": "docs/screenshots/schedule-network.png",
+      "source_sha256": "b5694bbc7a480455d4059c7e839127d2fc3f08d7dd0ffdee225c443b4d5fe7dd",
+      "screenshot_sha256": "3cd3fbc30a9f742ae63be793ca6f175b99438da7a762555b428a35e620d79abe",
       "width": 2400,
       "height": 1440
     }

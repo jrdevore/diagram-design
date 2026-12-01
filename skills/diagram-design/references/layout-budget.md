@@ -28,6 +28,7 @@ These are the per-type limits. The universal rows in SKILL.md §7 (9 nodes, 12 a
 | Max `alt` regions (sequence) | 2 |
 | Max fragment nesting (sequence) | 1 |
 | Max lanes (swimlane) | 5 |
+| Max lanes / commits / coral (git graph) | 5 / 16 / 2 |
 | Max items (quadrant) | 12 |
 | Max entities (ER) | 8 |
 | Max nesting levels (nested) | 6 |
@@ -50,6 +51,7 @@ These are the per-type limits. The universal rows in SKILL.md §7 (9 nodes, 12 a
 | Max cells (treemap) | 8 |
 | Max series (line chart) | 5 |
 | Max tasks (Gantt) | 12 |
+| Max stages (steps) | 7, exactly 1 focal stage |
 | Max points (scatter plot) | 30 |
 | Max series / outliers (box plot) | 8 / 8, 1 focal series |
 | Max stages / nodes / flows (sankey) | 3 / 8 / 12 |
@@ -58,6 +60,8 @@ These are the per-type limits. The universal rows in SKILL.md §7 (9 nodes, 12 a
 | Max columns / cards (kanban) | 5 / 12 total, 4 per column |
 | Max stages / rows (user journey) | 6 / 3, 2 pain markers |
 | Max stages / layers (service blueprint) | 6 stages; required customer / frontstage / backstage; optional evidence / support; 1 focal cell |
+| Unit Grid | 100 equal cells; 10 × 10; 4px gutters; 1 count; at most 1 focal completed cell |
+| Max tasks / precedence links / ranks (schedule network) | 8 / 12 / 5; all critical paths and total float |
 | Max zones / nodes / paths (deployment) | 3 / 6 / 8, 9 artifacts |
 | Max nodes / edges (dependency) | 9 / 14, 4 ranks, 1 cycle |
 | Max nodes / arcs (arc diagram) | 9 / 14, 1 focal arc |
